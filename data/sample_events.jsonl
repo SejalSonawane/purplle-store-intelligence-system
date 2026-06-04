@@ -1,0 +1,3 @@
+{"event_id": 1, "camera_id": "CAM3", "track_id": "42", "event_type": "enter", "zone": "entrance", "timestamp": "2026-06-03T14:18:30.449346+00:00", "bbox": {"x": 0.12, "y": 0.34, "w": 0.08, "h": 0.22}, "confidence": 0.91, "meta": {"zone": "entrance"}}
+{"event_id": 2, "camera_id": "CAM1", "track_id": "42", "event_type": "dwell", "zone": "skincare", "timestamp": "2026-06-03T14:20:15.102000+00:00", "bbox": {"x": 0.45, "y": 0.28, "w": 0.10, "h": 0.30}, "confidence": 0.87, "meta": {"zone": "skincare"}}
+{"event_id": 3, "camera_id": "CAM5", "track_id": "42", "event_type": "exit", "zone": "billing", "timestamp": "2026-06-03T14:25:00.000000+00:00", "bbox": {"x": 0.50, "y": 0.40, "w": 0.09, "h": 0.25}, "confidence": 0.89, "meta": {"zone": "billing"}}

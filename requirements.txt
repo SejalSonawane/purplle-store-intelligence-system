@@ -1,0 +1,41 @@
+# ──────────────────────────────────────────────────────────
+# Store Intelligence System — Python dependencies
+# ──────────────────────────────────────────────────────────
+
+# Web framework
+fastapi==0.111.0
+uvicorn[standard]==0.29.0
+jinja2==3.1.4
+
+# Database (async SQLite)
+sqlalchemy==2.0.30
+aiosqlite==0.20.0
+alembic==1.13.1
+
+# Configuration & validation
+pydantic==2.7.1
+pydantic-settings==2.2.1
+
+# HTTP client (for pipeline → API calls)
+httpx==0.27.0
+
+# Async utilities
+anyio==4.3.0
+
+# Logging
+structlog==24.1.0
+
+# Computer vision (pipeline)
+opencv-python-headless==4.9.0.80
+numpy==1.26.4
+ultralytics==8.1.0
+supervision==0.21.0
+
+# Testing
+pytest==8.2.0
+pytest-asyncio==0.23.6
+pytest-cov==5.0.0
+httpx==0.27.0          # also used as AsyncClient in tests
+
+# Linting / formatting (dev only)
+ruff==0.4.4

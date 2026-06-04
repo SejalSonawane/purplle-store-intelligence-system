@@ -1,0 +1,41 @@
+version: "3.9"
+
+# ──────────────────────────────────────────────────────────
+# Store Intelligence System — docker-compose
+# ──────────────────────────────────────────────────────────
+services:
+
+  api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: sis_api
+    restart: unless-stopped
+    ports:
+      - "8000:8000"
+    volumes:
+      # Same SQLite file as local dev (repo root)
+      - ./store_intelligence.db:/app/store_intelligence.db
+      # Mount logs for observability
+      - ./logs:/app/logs
+    environment:
+      - DATABASE_URL=sqlite:///./store_intelligence.db
+      - DEBUG=false
+      - LOITERING_THRESHOLD_SECONDS=120
+      - OVERCROWD_THRESHOLD_COUNT=20
+    healthcheck:
+      test: ["CMD", "python", "-c",
+             "import httpx; httpx.get('http://localhost:8000/health').raise_for_status()"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 15s
+
+  # ── Optional: dashboard (stub — wire up when implemented) ────────────────
+  # dashboard:
+  #   build:
+  #     context: ./dashboard
+  #   ports:
+  #     - "3000:3000"
+  #   depends_on:
+  #     - api
