@@ -199,7 +199,7 @@ docker compose up --build
 
 ## Dashboard Screenshots
 
-> **TODO:** Capture and add screenshots to `docs/screenshots/` **before final submission**.
+Screenshots of the dashboard are available in `docs/screenshots/`.
 
 | View      | File                                       | Description                              |
 | --------- | ------------------------------------------ | ---------------------------------------- |
@@ -336,7 +336,6 @@ Pipeline tuning (`run_pipeline.py`):
 | `confidence_threshold`    | `0.5`   | YOLO detection confidence cutoff                 |
 
 ---
+## License
 
-## Licence
-
-> **TODO:** Add a `LICENSE` file before final submission. Intended licence: MIT.
+This project was developed as part of the Purplle Tech Challenge 2026 and is shared for evaluation purposes.
